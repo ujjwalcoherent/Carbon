@@ -442,5 +442,42 @@
         "Mine Water Treatment": {}
       }
     }
+  },
+  "Mauritania": {
+    "By Raw Material Source": {
+      "Coal-Based Activated Carbon": {
+        "Bituminous Coal-Based": {},
+        "Lignite/Sub-Bituminous Coal-Based": {},
+        "Anthracite Coal-Based": {}
+      },
+      "Coconut Shell-Based Activated Carbon": {},
+      "Wood-Based Activated Carbon": {},
+      "Peat-Based Activated Carbon": {},
+      "Other Biomass-Based Activated Carbon (Bamboo-Based, etc.)": {}
+    },
+    "By Product Form": {
+      "Powdered Activated Carbon (PAC)": {},
+      "Granular Activated Carbon (GAC)": {},
+      "Extruded / Pelletized Activated Carbon (EAC)": {},
+      "Others (Bead / Spherical Activated Carbon, etc.)": {}
+    },
+    "By Supply Type": {
+      "Virgin Activated Carbon": {},
+      "Reactivated / Regenerated Activated Carbon": {}
+    },
+    "By Application": {
+      "Gold Mining": {
+        "Carbon-in-Leach (CIL)": {},
+        "Carbon-in-Pulp (CIP)": {},
+        "Carbon-in-Column (CIC)": {},
+        "Others": {}
+      },
+      "Water Treatment": {
+        "Potable / Drinking Water Treatment": {},
+        "Industrial Water Treatment": {},
+        "Wastewater / Effluent Treatment": {},
+        "Mine Water Treatment": {}
+      }
+    }
   }
 }
